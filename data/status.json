@@ -1,20 +1,20 @@
 {
-  "run_time": "2026-12-01T02:42:18.380149Z",
+  "run_time": "2026-12-02T11:00:09.237719Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 15,
-  "open": 3697,
-  "new_today": 11,
-  "removed_today": 9,
+  "days_with_success": 16,
+  "open": 3703,
+  "new_today": 100,
+  "removed_today": 105,
   "sources": [
     {
       "name": "affirm",
       "ok": true,
-      "count": 216
+      "count": 217
     },
     {
       "name": "airbnb",
       "ok": true,
-      "count": 194
+      "count": 189
     },
     {
       "name": "airtable",
@@ -24,12 +24,12 @@
     {
       "name": "asana",
       "ok": true,
-      "count": 104
+      "count": 102
     },
     {
       "name": "betterment",
       "ok": true,
-      "count": 22
+      "count": 21
     },
     {
       "name": "brex",
@@ -39,57 +39,57 @@
     {
       "name": "carta",
       "ok": true,
-      "count": 82
+      "count": 80
     },
     {
       "name": "chime",
       "ok": true,
-      "count": 78
+      "count": 79
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 253
+      "count": 260
     },
     {
       "name": "datadog",
       "ok": true,
-      "count": 391
+      "count": 387
     },
     {
       "name": "dropbox",
       "ok": true,
-      "count": 51
+      "count": 55
     },
     {
       "name": "duolingo",
       "ok": true,
-      "count": 54
+      "count": 55
     },
     {
       "name": "figma",
       "ok": true,
-      "count": 134
+      "count": 136
     },
     {
       "name": "flexport",
       "ok": true,
-      "count": 210
+      "count": 213
     },
     {
       "name": "gusto",
       "ok": true,
-      "count": 83
+      "count": 81
     },
     {
       "name": "reddit",
       "ok": true,
-      "count": 150
+      "count": 149
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 163
+      "count": 178
     },
     {
       "name": "sofi",
@@ -99,17 +99,17 @@
     {
       "name": "stripe",
       "ok": true,
-      "count": 769
+      "count": 764
     },
     {
       "name": "toast",
       "ok": true,
-      "count": 289
+      "count": 282
     },
     {
       "name": "twilio",
       "ok": true,
-      "count": 114
+      "count": 115
     }
   ]
 }
