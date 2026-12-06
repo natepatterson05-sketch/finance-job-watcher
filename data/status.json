@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-05T00:10:21.840908Z",
+  "run_time": "2026-12-06T02:21:31.645504Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 19,
-  "open": 3749,
-  "new_today": 88,
-  "removed_today": 81,
+  "days_with_success": 20,
+  "open": 3747,
+  "new_today": 6,
+  "removed_today": 10,
   "sources": [
     {
       "name": "affirm",
@@ -34,7 +34,7 @@
     {
       "name": "brex",
       "ok": true,
-      "count": 262
+      "count": 260
     },
     {
       "name": "carta",
@@ -49,12 +49,12 @@
     {
       "name": "coinbase",
       "ok": true,
-      "count": 260
+      "count": 259
     },
     {
       "name": "datadog",
       "ok": true,
-      "count": 391
+      "count": 392
     },
     {
       "name": "dropbox",
@@ -69,12 +69,12 @@
     {
       "name": "figma",
       "ok": true,
-      "count": 134
+      "count": 132
     },
     {
       "name": "flexport",
       "ok": true,
-      "count": 211
+      "count": 214
     },
     {
       "name": "gusto",
@@ -89,7 +89,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 182
+      "count": 179
     },
     {
       "name": "sofi",
@@ -104,12 +104,12 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 293
+      "count": 294
     },
     {
       "name": "twilio",
       "ok": true,
-      "count": 102
+      "count": 103
     }
   ]
 }
