@@ -1,20 +1,20 @@
 {
-  "run_time": "2026-12-08T02:21:34.889714Z",
+  "run_time": "2026-12-09T02:54:35.622210Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 22,
-  "open": 3730,
-  "new_today": 77,
-  "removed_today": 101,
+  "days_with_success": 23,
+  "open": 3723,
+  "new_today": 80,
+  "removed_today": 97,
   "sources": [
     {
       "name": "affirm",
       "ok": true,
-      "count": 228
+      "count": 224
     },
     {
       "name": "airbnb",
       "ok": true,
-      "count": 192
+      "count": 184
     },
     {
       "name": "airtable",
@@ -24,7 +24,7 @@
     {
       "name": "asana",
       "ok": true,
-      "count": 111
+      "count": 105
     },
     {
       "name": "betterment",
@@ -34,27 +34,27 @@
     {
       "name": "brex",
       "ok": true,
-      "count": 263
+      "count": 264
     },
     {
       "name": "carta",
       "ok": true,
-      "count": 76
+      "count": 75
     },
     {
       "name": "chime",
       "ok": true,
-      "count": 77
+      "count": 78
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 253
+      "count": 256
     },
     {
       "name": "datadog",
       "ok": true,
-      "count": 390
+      "count": 395
     },
     {
       "name": "dropbox",
@@ -69,17 +69,17 @@
     {
       "name": "figma",
       "ok": true,
-      "count": 137
+      "count": 142
     },
     {
       "name": "flexport",
       "ok": true,
-      "count": 215
+      "count": 219
     },
     {
       "name": "gusto",
       "ok": true,
-      "count": 83
+      "count": 82
     },
     {
       "name": "reddit",
@@ -89,17 +89,17 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 178
+      "count": 179
     },
     {
       "name": "sofi",
       "ok": true,
-      "count": 58
+      "count": 60
     },
     {
       "name": "stripe",
       "ok": true,
-      "count": 742
+      "count": 738
     },
     {
       "name": "toast",
@@ -109,7 +109,7 @@
     {
       "name": "twilio",
       "ok": true,
-      "count": 105
+      "count": 100
     }
   ]
 }
