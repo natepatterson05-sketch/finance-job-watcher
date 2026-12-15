@@ -1,20 +1,20 @@
 {
-  "run_time": "2026-12-14T03:52:54.158824Z",
+  "run_time": "2026-12-15T10:11:02.719597Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 28,
-  "open": 3766,
-  "new_today": 6,
-  "removed_today": 14,
+  "days_with_success": 29,
+  "open": 3713,
+  "new_today": 86,
+  "removed_today": 156,
   "sources": [
     {
       "name": "affirm",
       "ok": true,
-      "count": 222
+      "count": 218
     },
     {
       "name": "airbnb",
       "ok": true,
-      "count": 178
+      "count": 177
     },
     {
       "name": "airtable",
@@ -24,7 +24,7 @@
     {
       "name": "asana",
       "ok": true,
-      "count": 118
+      "count": 117
     },
     {
       "name": "betterment",
@@ -34,82 +34,82 @@
     {
       "name": "brex",
       "ok": true,
-      "count": 288
+      "count": 280
     },
     {
       "name": "carta",
       "ok": true,
-      "count": 64
+      "count": 62
     },
     {
       "name": "chime",
       "ok": true,
-      "count": 75
+      "count": 76
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 245
+      "count": 229
     },
     {
       "name": "datadog",
       "ok": true,
-      "count": 405
+      "count": 399
     },
     {
       "name": "dropbox",
       "ok": true,
-      "count": 89
+      "count": 80
     },
     {
       "name": "duolingo",
       "ok": true,
-      "count": 62
+      "count": 61
     },
     {
       "name": "figma",
       "ok": true,
-      "count": 147
+      "count": 151
     },
     {
       "name": "flexport",
       "ok": true,
-      "count": 227
+      "count": 226
     },
     {
       "name": "gusto",
       "ok": true,
-      "count": 84
+      "count": 85
     },
     {
       "name": "reddit",
       "ok": true,
-      "count": 183
+      "count": 177
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 181
+      "count": 187
     },
     {
       "name": "sofi",
       "ok": true,
-      "count": 60
+      "count": 62
     },
     {
       "name": "stripe",
       "ok": true,
-      "count": 730
+      "count": 736
     },
     {
       "name": "toast",
       "ok": true,
-      "count": 267
+      "count": 257
     },
     {
       "name": "twilio",
       "ok": true,
-      "count": 111
+      "count": 103
     }
   ]
 }
