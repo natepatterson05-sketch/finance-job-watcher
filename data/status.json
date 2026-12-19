@@ -1,20 +1,20 @@
 {
-  "run_time": "2026-12-18T00:35:42.743328Z",
+  "run_time": "2026-12-19T00:29:55.674280Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 32,
-  "open": 3797,
-  "new_today": 72,
-  "removed_today": 87,
+  "days_with_success": 33,
+  "open": 3796,
+  "new_today": 96,
+  "removed_today": 104,
   "sources": [
     {
       "name": "affirm",
       "ok": true,
-      "count": 215
+      "count": 219
     },
     {
       "name": "airbnb",
       "ok": true,
-      "count": 179
+      "count": 189
     },
     {
       "name": "airtable",
@@ -29,37 +29,37 @@
     {
       "name": "betterment",
       "ok": true,
-      "count": 19
+      "count": 17
     },
     {
       "name": "brex",
       "ok": true,
-      "count": 274
+      "count": 283
     },
     {
       "name": "carta",
       "ok": true,
-      "count": 62
+      "count": 63
     },
     {
       "name": "chime",
       "ok": true,
-      "count": 77
+      "count": 79
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 223
+      "count": 221
     },
     {
       "name": "datadog",
       "ok": true,
-      "count": 404
+      "count": 392
     },
     {
       "name": "dropbox",
       "ok": true,
-      "count": 81
+      "count": 78
     },
     {
       "name": "duolingo",
@@ -69,22 +69,22 @@
     {
       "name": "figma",
       "ok": true,
-      "count": 155
+      "count": 152
     },
     {
       "name": "flexport",
       "ok": true,
-      "count": 228
+      "count": 225
     },
     {
       "name": "gusto",
       "ok": true,
-      "count": 80
+      "count": 83
     },
     {
       "name": "reddit",
       "ok": true,
-      "count": 175
+      "count": 176
     },
     {
       "name": "robinhood",
@@ -109,7 +109,7 @@
     {
       "name": "twilio",
       "ok": true,
-      "count": 109
+      "count": 103
     }
   ]
 }
