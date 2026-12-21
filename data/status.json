@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-20T17:26:29.095974Z",
+  "run_time": "2026-12-21T00:23:54.677960Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 34,
+  "days_with_success": 35,
   "open": 3787,
-  "new_today": 4,
-  "removed_today": 14,
+  "new_today": 3,
+  "removed_today": 3,
   "sources": [
     {
       "name": "affirm",
@@ -99,12 +99,12 @@
     {
       "name": "stripe",
       "ok": true,
-      "count": 741
+      "count": 740
     },
     {
       "name": "toast",
       "ok": true,
-      "count": 306
+      "count": 307
     },
     {
       "name": "twilio",
