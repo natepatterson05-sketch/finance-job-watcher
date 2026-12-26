@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-25T01:20:41.008897Z",
+  "run_time": "2026-12-26T01:11:24.188281Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 39,
-  "open": 3761,
-  "new_today": 14,
-  "removed_today": 19,
+  "days_with_success": 40,
+  "open": 3758,
+  "new_today": 0,
+  "removed_today": 3,
   "sources": [
     {
       "name": "affirm",
@@ -99,7 +99,7 @@
     {
       "name": "stripe",
       "ok": true,
-      "count": 724
+      "count": 721
     },
     {
       "name": "toast",
