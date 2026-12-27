@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-26T01:11:24.188281Z",
+  "run_time": "2026-12-27T00:49:11.837735Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 40,
+  "days_with_success": 41,
   "open": 3758,
-  "new_today": 0,
-  "removed_today": 3,
+  "new_today": 1,
+  "removed_today": 2,
   "sources": [
     {
       "name": "affirm",
@@ -74,7 +74,7 @@
     {
       "name": "flexport",
       "ok": true,
-      "count": 231
+      "count": 232
     },
     {
       "name": "gusto",
@@ -89,7 +89,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 218
+      "count": 217
     },
     {
       "name": "sofi",
