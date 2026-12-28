@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-27T00:49:11.837735Z",
+  "run_time": "2026-12-28T01:06:02.216854Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 41,
-  "open": 3758,
-  "new_today": 1,
-  "removed_today": 2,
+  "days_with_success": 42,
+  "open": 3759,
+  "new_today": 0,
+  "removed_today": 1,
   "sources": [
     {
       "name": "affirm",
@@ -89,7 +89,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 217
+      "count": 218
     },
     {
       "name": "sofi",
@@ -99,12 +99,12 @@
     {
       "name": "stripe",
       "ok": true,
-      "count": 721
+      "count": 722
     },
     {
       "name": "toast",
       "ok": true,
-      "count": 307
+      "count": 306
     },
     {
       "name": "twilio",
