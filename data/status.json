@@ -1,20 +1,20 @@
 {
-  "run_time": "2026-12-29T01:15:12.525858Z",
+  "run_time": "2026-12-30T01:52:43.066219Z",
   "first_run_date": "2026-11-16",
-  "days_with_success": 43,
-  "open": 3742,
-  "new_today": 16,
-  "removed_today": 35,
+  "days_with_success": 44,
+  "open": 3751,
+  "new_today": 19,
+  "removed_today": 14,
   "sources": [
     {
       "name": "affirm",
       "ok": true,
-      "count": 197
+      "count": 199
     },
     {
       "name": "airbnb",
       "ok": true,
-      "count": 198
+      "count": 197
     },
     {
       "name": "airtable",
@@ -59,7 +59,7 @@
     {
       "name": "dropbox",
       "ok": true,
-      "count": 84
+      "count": 87
     },
     {
       "name": "duolingo",
@@ -79,7 +79,7 @@
     {
       "name": "gusto",
       "ok": true,
-      "count": 85
+      "count": 86
     },
     {
       "name": "reddit",
@@ -89,12 +89,12 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 214
+      "count": 218
     },
     {
       "name": "sofi",
       "ok": true,
-      "count": 75
+      "count": 77
     },
     {
       "name": "stripe",
@@ -104,7 +104,7 @@
     {
       "name": "toast",
       "ok": true,
-      "count": 299
+      "count": 297
     },
     {
       "name": "twilio",
